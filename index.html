@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>쿨제이 오피스 — 제주 AI 강사 김정혜 | 생성형 AI · 바이브코딩</title>
+<meta name="description" content="제주 AI 강사 쿨제이(김정혜)의 개인 오피스. 생성형 AI·바이브코딩 강의와 컨설팅, AI 툴킷 아카이브, 호두 비서의 루틴, 제주 라운지 기록을 한 곳에서.">
+<meta name="author" content="김정혜 (쿨제이)">
+<meta name="theme-color" content="#0D1117">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://coolfacejh.github.io/coolj-office/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="쿨제이 오피스">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://coolfacejh.github.io/coolj-office/">
+<meta property="og:title" content="쿨제이 오피스 — 제주 AI 강사 김정혜 | 생성형 AI · 바이브코딩">
+<meta property="og:description" content="제주에서 생성형 AI와 바이브코딩으로 강의하고, 쓰고, 가르칩니다. 다섯 개의 방으로 이루어진 쿨제이의 개인 오피스.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="쿨제이 오피스 — 제주 AI 강사 김정혜">
+<meta name="twitter:description" content="생성형 AI · 바이브코딩 강의와 컨설팅, AI 툴킷 아카이브, 호두 비서의 루틴, 제주 라운지.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "김정혜",
+  "alternateName": "쿨제이",
+  "jobTitle": "생성형 AI · 바이브코딩 강사",
+  "description": "제주에서 생성형 AI와 바이브코딩을 가르치고 컨설팅합니다.",
+  "url": "https://coolfacejh.github.io/coolj-office/",
+  "telephone": "+82-10-2654-4108",
+  "email": "coolfacejh@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "제주시", "addressCountry": "KR"},
+  "sameAs": ["https://blog.naver.com/coolfacejh"],
+  "knowsAbout": ["생성형 AI", "바이브코딩", "캔바", "숏폼 콘텐츠", "AI 에이전트"]
+}
+</script>
+
+<style>
+:root{
+  --bg:#0D1117;
+  --bg-2:#141B24;
+  --paper:#F4F1EA;
+  --muted:rgba(244,241,234,.60);
+  --faint:rgba(244,241,234,.36);
+  --line:rgba(244,241,234,.12);
+  --line-soft:rgba(244,241,234,.055);
+  --clay:#E06D44;
+  --clay-soft:#F0A483;
+  --rail:272px;
+  --sans:"Noto Sans KR","Noto Sans CJK KR",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  --serif:"Noto Serif KR","Noto Serif CJK KR",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --g1:rgba(224,109,68,.16);
+  --g2:rgba(224,109,68,.05);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--paper);
+  font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.68;
+  letter-spacing:-.012em;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body[data-room="studio"]{--g1:rgba(224,109,68,.17);--g2:rgba(224,109,68,.05)}
+body[data-room="lab"]{--g1:rgba(96,132,158,.15);--g2:rgba(224,109,68,.07)}
+body[data-room="desk"]{--g1:rgba(224,109,68,.13);--g2:rgba(120,104,92,.10)}
+body[data-room="hodu"]{--g1:rgba(196,150,110,.14);--g2:rgba(224,109,68,.06)}
+body[data-room="lounge"]{--g1:rgba(74,110,126,.17);--g2:rgba(224,109,68,.06)}
+
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p{margin:0}
+::selection{background:var(--clay);color:#120D0A}
+
+/* ambient grain + type grain */
+body::after{
+  content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='0.55'/></svg>");
+  mix-blend-mode:overlay;
+}
+
+/* ══════════ RAIL ══════════ */
+.rail{
+  position:fixed;top:0;left:0;bottom:0;width:var(--rail);z-index:40;
+  display:flex;flex-direction:column;gap:30px;padding:32px 24px 26px;
+  border-right:1px solid var(--line);
+  background:linear-gradient(180deg,#090D12 0%,#0D1117 55%,#10161F 100%);
+}
+.brand{display:flex;align-items:center;gap:13px;padding:0 4px}
+.brand__mark{
+  width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;
+  border:1px solid rgba(224,109,68,.55);color:var(--clay-soft);
+  font-family:var(--serif);font-weight:600;font-size:1.16rem;line-height:1;
+  position:relative;background:rgba(224,109,68,.07);
+}
+.brand__mark::after{content:"";position:absolute;inset:4px;border:1px solid rgba(224,109,68,.16)}
+.brand__name{font-size:.95rem;font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.brand__sub{font-family:var(--mono);font-size:.56rem;letter-spacing:.2em;color:var(--faint);text-transform:uppercase;margin-top:3px}
+
+.nav{display:flex;flex-direction:column;gap:1px;margin-top:2px}
+.nav__item{
+  position:relative;display:grid;grid-template-columns:auto 1fr;column-gap:11px;align-items:baseline;
+  width:100%;padding:11px 10px 11px 15px;background:none;border:0;cursor:pointer;
+  color:var(--muted);text-align:left;transition:color .35s ease,background-color .35s ease;
+}
+.nav__item::before{
+  content:"";position:absolute;left:0;top:50%;width:1px;height:0;background:var(--clay);
+  transform:translateY(-50%);transition:height .4s cubic-bezier(.2,.7,.2,1);
+}
+.nav__item:hover{color:var(--paper);background:rgba(244,241,234,.02)}
+.nav__item[aria-selected="true"]{color:var(--paper)}
+.nav__item[aria-selected="true"]::before{height:56%}
+.nav__num{font-family:var(--mono);font-size:.63rem;letter-spacing:.04em;color:var(--faint);transition:color .35s}
+.nav__item[aria-selected="true"] .nav__num{color:var(--clay)}
+.nav__label{font-size:.93rem;font-weight:500;letter-spacing:-.015em}
+.nav__en{display:block;font-family:var(--mono);font-size:.55rem;letter-spacing:.17em;text-transform:uppercase;color:var(--faint);margin-top:1px}
+
+.rail__foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:12px}
+.clock{display:flex;align-items:baseline;gap:8px}
+.clock__time{font-family:var(--mono);font-size:1.12rem;letter-spacing:.06em;color:var(--paper);font-weight:400}
+.clock__zone{font-family:var(--mono);font-size:.56rem;letter-spacing:.16em;color:var(--faint)}
+.rail__meta{font-family:var(--mono);font-size:.58rem;line-height:1.9;letter-spacing:.09em;color:var(--faint);text-transform:uppercase}
+.rail__meta b{color:var(--muted);font-weight:400}
+.status{display:flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.56rem;letter-spacing:.13em;color:var(--faint);text-transform:uppercase}
+.status i{width:5px;height:5px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 3px rgba(224,109,68,.16);animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+
+/* ══════════ AMBIENCE / GRID ══════════ */
+.ambience{
+  position:fixed;inset:0 0 0 var(--rail);z-index:0;pointer-events:none;
+  background:
+    radial-gradient(880px 640px at 76% 4%,var(--g1),transparent 62%),
+    radial-gradient(780px 540px at 6% 96%,var(--g2),transparent 66%);
+  transition:background 1.1s ease;
+}
+.gridlines{
+  position:fixed;inset:0 0 0 var(--rail);z-index:0;pointer-events:none;opacity:.7;
+  background-image:linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+  background-size:calc(100% / 6) 100%;
+}
+.gridlines::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(180deg,var(--line-soft) 1px,transparent 1px);
+  background-size:100% 220px;opacity:.5;
+}
+.vlabel{
+  position:fixed;right:14px;top:50%;transform:translateY(-50%) rotate(180deg);
+  writing-mode:vertical-rl;z-index:5;pointer-events:none;
+  font-family:var(--mono);font-size:.55rem;letter-spacing:.42em;text-transform:uppercase;
+  color:rgba(244,241,234,.16);
+}
+
+main{position:relative;margin-left:var(--rail);min-height:100vh;z-index:2}
+
+/* ══════════ ROOMS ══════════ */
+.room{display:none}
+.room.is-active{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(20px,4.4vw,74px) 110px;position:relative}
+.reveal{opacity:0}
+.room.is-active .reveal{animation:rise .72s cubic-bezier(.22,.68,.3,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+.eyebrow{
+  display:flex;align-items:center;gap:14px;margin-bottom:22px;
+  font-family:var(--mono);font-size:.63rem;letter-spacing:.26em;text-transform:uppercase;color:var(--clay-soft);
+}
+.eyebrow::after{content:"";height:1px;flex:0 0 64px;background:linear-gradient(90deg,rgba(224,109,68,.55),transparent)}
+.eyebrow span{color:var(--faint)}
+
+.room-title{
+  font-size:clamp(2rem,4.2vw,3.4rem);font-weight:900;line-height:1.06;letter-spacing:-.045em;
+}
+.room-title em{font-family:var(--serif);font-weight:600;font-style:italic;color:var(--clay-soft);letter-spacing:-.02em}
+.lead{max-width:48ch;color:var(--muted);font-size:.98rem;line-height:1.85;margin-top:18px}
+.lead strong{color:var(--paper);font-weight:500}
+.room-head{margin-bottom:clamp(30px,4.5vw,52px)}
+
+.sec{margin-top:clamp(34px,5vw,58px)}
+.sec__head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.sec__title{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.sec__title b{color:var(--clay);font-family:var(--mono);font-weight:400;margin-right:9px;letter-spacing:.06em}
+.sec__aside{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+
+/* ══════════ HERO (STUDIO) ══════════ */
+.hero{padding-top:clamp(6px,3vh,34px)}
+.hero__time{
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-bottom:26px;
+  display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;
+}
+.hero__time b{color:var(--clay-soft);font-weight:400}
+.hero__title{
+  font-size:clamp(2.55rem,6.4vw,5.6rem);font-weight:900;line-height:.98;letter-spacing:-.055em;
+}
+.hero__title .l1{display:block}
+.hero__title em{
+  font-family:var(--serif);font-style:italic;font-weight:600;color:var(--clay-soft);
+  position:relative;letter-spacing:-.02em;
+}
+.hero__title em::after{
+  content:"";position:absolute;left:0;right:-2px;bottom:.06em;height:2px;
+  background:linear-gradient(90deg,var(--clay),rgba(224,109,68,0));
+}
+.hero__sub{
+  margin-top:28px;max-width:44ch;color:var(--muted);font-size:1rem;line-height:1.9;
+}
+.hero__sub b{color:var(--paper);font-weight:500}
+.hero__greet{
+  margin-top:36px;padding:20px 22px;border-left:2px solid var(--clay);
+  background:linear-gradient(90deg,rgba(224,109,68,.09),rgba(224,109,68,0) 70%);
+}
+.hero__greet p{font-family:var(--serif);font-size:clamp(1.05rem,1.9vw,1.35rem);line-height:1.6;letter-spacing:-.02em}
+.hero__greet small{display:block;margin-top:7px;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+
+.studio-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:44px;align-items:start}
+
+.card{
+  position:relative;border:1px solid var(--line);
+  background:linear-gradient(165deg,rgba(244,241,234,.048),rgba(244,241,234,.012));
+  padding:24px;transition:border-color .45s ease,transform .45s ease,background .45s ease;
+}
+.card::after{
+  content:"";position:absolute;top:-1px;right:-1px;width:10px;height:10px;
+  border-top:1px solid var(--clay);border-right:1px solid var(--clay);
+  opacity:0;transition:opacity .45s ease;pointer-events:none;
+}
+.card:hover::after{opacity:1}
+.card:hover{border-color:rgba(224,109,68,.42);transform:translateY(-3px);background:linear-gradient(165deg,rgba(244,241,234,.07),rgba(244,241,234,.018))}
+.card__label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.19em;text-transform:uppercase;color:var(--faint)}
+.card__label b{color:var(--clay);font-weight:400}
+.card h3{font-size:1.02rem;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+.card p{font-size:.9rem;color:var(--muted);line-height:1.8}
+
+.focus{display:flex;flex-direction:column;height:100%}
+.focus textarea{
+  width:100%;min-height:116px;margin-top:2px;padding:14px 15px;
+  background:rgba(9,13,18,.55);border:1px solid var(--line-soft);color:var(--paper);
+  font-family:var(--serif);font-size:1.06rem;line-height:1.75;resize:vertical;outline:none;
+  transition:border-color .35s,background .35s;
+}
+.focus textarea:focus{border-color:rgba(224,109,68,.55);background:rgba(9,13,18,.8)}
+.focus__foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.saved{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);transition:color .3s}
+.saved.is-live{color:var(--clay-soft)}
+.hint{font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,241,234,.26)}
+
+.contacts{display:flex;flex-direction:column;gap:1px;background:var(--line-soft)}
+.contact{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;
+  padding:15px 16px;background:var(--bg);transition:background .35s,padding .35s;
+}
+.contact:hover{background:rgba(224,109,68,.08);padding-left:20px}
+.contact__ico{width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--line);color:var(--clay-soft)}
+.contact__k{font-family:var(--mono);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.contact__v{font-size:.88rem;color:var(--paper);letter-spacing:-.01em;margin-top:1px}
+.contact__arrow{color:var(--faint);font-family:var(--mono);font-size:.85rem;transition:transform .35s,color .35s}
+.contact:hover .contact__arrow{transform:translateX(4px);color:var(--clay)}
+
+.stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:80px}
+.tag{
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.11em;text-transform:uppercase;
+  padding:7px 11px;border:1px solid var(--line-soft);color:var(--muted);
+  transition:border-color .35s,color .35s;
+}
+.tag:hover{border-color:rgba(224,109,68,.5);color:var(--paper)}
+
+/* ══════════ GRIDS ══════════ */
+.grid{display:grid;gap:15px}
+.grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid--auto{grid-template-columns:repeat(auto-fit,minmax(238px,1fr))}
+
+/* ══════════ ARCHIVE (LAB) ══════════ */
+.archive{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.entry{
+  display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:start;
+  padding:22px 6px 22px 2px;background:var(--bg);position:relative;
+  transition:background .4s,padding-left .4s;
+}
+.entry:hover{background:rgba(244,241,234,.028);padding-left:12px}
+.entry__no{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--clay);padding-top:6px;min-width:26px}
+.entry__body h3{font-size:1.12rem;font-weight:700;letter-spacing:-.025em;line-height:1.45}
+.entry__body h3 a{transition:color .3s}
+.entry:hover .entry__body h3 a{color:var(--clay-soft)}
+.entry__body p{font-size:.87rem;color:var(--muted);margin-top:7px;line-height:1.75;max-width:56ch}
+.entry__meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:11px;
+  font-family:var(--mono);font-size:.55rem;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
+.entry__go{font-family:var(--mono);font-size:.95rem;color:var(--faint);padding-top:4px;transition:transform .35s,color .35s}
+.entry:hover .entry__go{transform:translate(3px,-3px);color:var(--clay)}
+
+/* ══════════ PROMPTS ══════════ */
+.prompt{
+  display:flex;flex-direction:column;gap:11px;min-height:100%;
+}
+.prompt__top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.prompt__title{font-size:.95rem;font-weight:700;letter-spacing:-.02em}
+.prompt__text{
+  font-family:var(--mono);font-size:.74rem;line-height:1.95;color:rgba(244,241,234,.66);
+  white-space:pre-wrap;word-break:keep-all;flex:1;
+  border-left:1px solid var(--line);padding-left:13px;
+}
+.prompt__act{display:flex;align-items:center;gap:8px;margin-top:2px}
+.mini{
+  background:none;border:1px solid var(--line);color:var(--muted);cursor:pointer;
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:6px 10px;transition:all .3s;
+}
+.mini:hover{border-color:rgba(224,109,68,.6);color:var(--paper);background:rgba(224,109,68,.08)}
+.mini--del{color:rgba(244,241,234,.28);border-color:transparent;padding:6px 7px;font-size:.72rem;letter-spacing:0}
+.mini--del:hover{color:var(--clay-soft);background:rgba(224,109,68,.1);border-color:transparent}
+.mini.is-done{color:var(--clay-soft);border-color:rgba(224,109,68,.5)}
+
+.form{display:grid;gap:9px;margin-top:16px}
+.form__row{display:grid;grid-template-columns:1fr 1fr auto;gap:9px;align-items:stretch}
+
+/* fields */
+.field{
+  width:100%;padding:11px 13px;background:rgba(9,13,18,.55);border:1px solid var(--line-soft);
+  color:var(--paper);font-family:var(--sans);font-size:.88rem;line-height:1.6;outline:none;
+  transition:border-color .3s,background .3s;border-radius:0;
+}
+.field:focus{border-color:rgba(224,109,68,.55);background:rgba(9,13,18,.85)}
+.field::placeholder{color:rgba(244,241,234,.28)}
+textarea.field{resize:vertical;min-height:74px;font-family:var(--sans)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--clay);color:#160F0B;border:1px solid var(--clay);cursor:pointer;
+  padding:11px 18px;font-size:.8rem;font-weight:700;letter-spacing:.02em;
+  transition:background .3s,transform .3s,border-color .3s;
+}
+.btn:hover{background:var(--clay-soft);border-color:var(--clay-soft);transform:translateY(-1px)}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+
+/* ══════════ CURRICULUM ══════════ */
+.course{display:flex;flex-direction:column;gap:10px;min-height:100%}
+.course__no{font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;color:var(--clay)}
+.course h3{font-size:1.06rem;line-height:1.4}
+.course p{font-size:.86rem}
+.course ul{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-direction:column;gap:5px}
+.course li{font-size:.8rem;color:var(--muted);padding-left:13px;position:relative;line-height:1.7}
+.course li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:var(--clay);opacity:.7}
+
+/* ══════════ TODO ══════════ */
+.todo-wrap{margin-top:4px}
+.todo-input{display:grid;grid-template-columns:1fr auto;gap:9px}
+.todos{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column}
+.todo{display:flex;align-items:flex-start;gap:12px;padding:13px 2px;border-bottom:1px dashed var(--line-soft);animation:rise .4s ease both}
+.todo__check{
+  width:17px;height:17px;flex:0 0 auto;margin-top:4px;border:1px solid var(--line);background:none;
+  cursor:pointer;position:relative;transition:all .3s;
+}
+.todo__check:hover{border-color:var(--clay)}
+.todo__check::after{
+  content:"";position:absolute;left:4px;top:1px;width:6px;height:10px;
+  border-right:1.5px solid #160F0B;border-bottom:1.5px solid #160F0B;
+  transform:rotate(40deg) scale(0);transition:transform .25s;
+}
+.todo.is-done .todo__check{background:var(--clay);border-color:var(--clay)}
+.todo.is-done .todo__check::after{transform:rotate(40deg) scale(1)}
+.todo__text{flex:1;font-size:.92rem;line-height:1.65;word-break:keep-all;transition:color .3s}
+.todo.is-done .todo__text{color:var(--faint);text-decoration:line-through;text-decoration-color:rgba(224,109,68,.5)}
+.todo__del{background:none;border:0;color:rgba(244,241,234,.22);cursor:pointer;font-size:.9rem;padding:0 4px;transition:color .3s}
+.todo__del:hover{color:var(--clay-soft)}
+.progress{display:flex;align-items:center;gap:12px;margin-top:16px}
+.progress__bar{flex:1;height:2px;background:rgba(244,241,234,.09);overflow:hidden}
+.progress__fill{height:100%;width:0;background:var(--clay);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.progress__txt{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
+.empty{
+  padding:24px 4px;font-size:.86rem;color:rgba(244,241,234,.30);line-height:1.8;
+  border-bottom:1px dashed var(--line-soft);
+}
+
+/* ══════════ HODU ══════════ */
+.hodu{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px;align-items:stretch}
+.hodu__card{
+  display:flex;flex-direction:column;justify-content:space-between;gap:22px;
+  background:linear-gradient(160deg,rgba(224,109,68,.10),rgba(244,241,234,.02));
+  border:1px solid rgba(224,109,68,.24);padding:26px;
+}
+.hodu__mono{
+  width:64px;height:64px;display:grid;place-items:center;
+  border:1px solid rgba(224,109,68,.5);color:var(--clay-soft);
+  font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1;
+  background:rgba(224,109,68,.08);position:relative;
+}
+.hodu__mono::after{content:"";position:absolute;inset:5px;border:1px solid rgba(224,109,68,.18)}
+.hodu__name{font-size:1.3rem;font-weight:700;letter-spacing:-.03em;margin-top:18px}
+.hodu__role{font-family:var(--mono);font-size:.58rem;letter-spacing:.19em;text-transform:uppercase;color:var(--clay-soft);margin-top:5px}
+.hodu__quote{font-family:var(--serif);font-size:.98rem;line-height:1.85;color:rgba(244,241,234,.72);margin-top:16px}
+.hodu__list{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);height:100%}
+.routine{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:16px;background:var(--bg)}
+.routine__time{font-family:var(--mono);font-size:.92rem;color:var(--clay-soft);letter-spacing:.02em}
+.routine__k{font-size:.9rem;font-weight:500;letter-spacing:-.015em}
+.routine__d{font-family:var(--mono);font-size:.55rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:2px}
+.routine__next{
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.08em;color:var(--muted);
+  text-align:right;white-space:nowrap;
+}
+.routine__next b{display:block;color:var(--clay-soft);font-weight:400}
+
+/* ══════════ LOUNGE ══════════ */
+.place{display:flex;flex-direction:column;gap:9px;min-height:100%;position:relative;overflow:hidden}
+.place__kicker{font-family:var(--mono);font-size:.55rem;letter-spacing:.17em;text-transform:uppercase;color:var(--clay)}
+.place h3{font-family:var(--serif);font-size:1.14rem;font-weight:600;letter-spacing:-.02em}
+.place p{font-size:.85rem;line-height:1.78}
+.place__glyph{
+  position:absolute;right:-8px;bottom:-18px;font-family:var(--serif);font-size:4.6rem;line-height:1;
+  color:rgba(244,241,234,.045);pointer-events:none;letter-spacing:-.04em;
+}
+.place--mine{border-color:rgba(224,109,68,.3);background:linear-gradient(160deg,rgba(224,109,68,.09),rgba(244,241,234,.014))}
+
+/* ══════════ FOOTER ══════════ */
+.foot{
+  margin-top:clamp(52px,7vw,86px);padding-top:22px;border-top:1px solid var(--line-soft);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  font-family:var(--mono);font-size:.57rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,241,234,.28);
+}
+.foot a{transition:color .3s}
+.foot a:hover{color:var(--clay-soft)}
+
+/* ══════════ TOAST ══════════ */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:var(--paper);color:#12161C;padding:11px 20px;font-size:.8rem;font-weight:500;
+  letter-spacing:-.01em;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);max-width:calc(100vw - 40px);text-align:center;
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+/* ══════════ TOPBAR (mobile only) ══════════ */
+.topbar{display:none}
+
+/* ══════════ RESPONSIVE ══════════ */
+@media (max-width:1040px){
+  .studio-grid{grid-template-columns:1fr}
+  .hodu{grid-template-columns:1fr}
+  .grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:960px){
+  :root{--rail:0px}
+  .rail{
+    top:auto;left:0;right:0;bottom:0;width:100%;height:auto;padding:0;
+    flex-direction:row;gap:0;border-right:0;border-top:1px solid var(--line);
+    background:rgba(9,13,18,.93);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    z-index:60;
+  }
+  .brand,.rail__foot{display:none}
+  .nav{flex-direction:row;width:100%;gap:0;margin:0;padding:5px 4px calc(8px + env(safe-area-inset-bottom));justify-content:space-around}
+  .nav__item{flex:1 1 0;min-width:0;grid-template-columns:1fr;justify-items:center;row-gap:1px;padding:9px 2px 7px;text-align:center}
+  .nav__item::before{left:50%;top:0;width:0;height:2px;transform:translateX(-50%);transition:width .35s}
+  .nav__item[aria-selected="true"]::before{height:2px;width:24px}
+  .nav__num{font-size:.52rem;line-height:1}
+  .nav__label{font-size:.66rem;font-weight:500;line-height:1.3}
+  .nav__en{display:none}
+  .topbar{
+    display:flex;position:sticky;top:0;z-index:50;align-items:center;justify-content:space-between;
+    gap:10px;padding:13px 20px;background:rgba(9,13,18,.86);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft);
+  }
+  .topbar__brand{display:flex;align-items:center;gap:9px;font-size:.84rem;font-weight:700;letter-spacing:-.02em}
+  .topbar__mark{width:24px;height:24px;display:grid;place-items:center;border:1px solid rgba(224,109,68,.55);
+    color:var(--clay-soft);font-family:var(--serif);font-size:.72rem;background:rgba(224,109,68,.08)}
+  .topbar__time{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--faint)}
+  main{margin-left:0}
+  .ambience,.gridlines{inset:0}
+  .vlabel{display:none}
+  .wrap{padding:26px 20px 96px;max-width:100%}
+  .grid--2,.grid--3{grid-template-columns:1fr}
+  .grid--auto{grid-template-columns:1fr}
+  .stack{margin-top:44px}
+  .entry{grid-template-columns:auto 1fr;gap:14px;padding-right:0}
+  .entry__go{display:none}
+  .form__row{grid-template-columns:1fr}
+  .routine{grid-template-columns:56px 1fr;row-gap:6px}
+  .routine__next{grid-column:2;text-align:left}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+  .room-title{font-size:clamp(1.85rem,7.4vw,2.5rem)}
+  .hero__title{font-size:clamp(2.35rem,10.4vw,3.4rem)}
+}
+@media (max-width:420px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .card{padding:19px}
+  .contact{padding:13px 12px;gap:11px}
+  .contact__v{font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-delay:0ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .reveal{opacity:1}
+}
+:focus-visible{outline:1px solid var(--clay);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--clay);color:#120D0A;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+</style>
+</head>
+<body data-room="studio">
+
+<a class="skip" href="#room-studio">본문으로 건너뛰기</a>
+
+<div class="ambience" aria-hidden="true"></div>
+<div class="gridlines" aria-hidden="true"></div>
+<div class="vlabel" aria-hidden="true">CoolJ Office · Jeju · 33.4996°N 126.5312°E</div>
+
+<aside class="rail">
+  <div class="brand">
+    <div class="brand__mark" aria-hidden="true">ㅋ</div>
+    <div>
+      <div class="brand__name">쿨제이 오피스</div>
+      <div class="brand__sub">CoolJ · Jeju</div>
+    </div>
+  </div>
+
+  <nav class="nav" role="tablist" aria-label="오피스의 방">
+    <button class="nav__item" role="tab" id="tab-studio" aria-controls="room-studio" aria-selected="true" tabindex="0" data-room="studio">
+      <span class="nav__num">01</span>
+      <span><span class="nav__label">스튜디오</span><span class="nav__en">Studio</span></span>
+    </button>
+    <button class="nav__item" role="tab" id="tab-lab" aria-controls="room-lab" aria-selected="false" tabindex="-1" data-room="lab">
+      <span class="nav__num">02</span>
+      <span><span class="nav__label">바이브코딩 랩</span><span class="nav__en">Lab</span></span>
+    </button>
+    <button class="nav__item" role="tab" id="tab-desk" aria-controls="room-desk" aria-selected="false" tabindex="-1" data-room="desk">
+      <span class="nav__num">03</span>
+      <span><span class="nav__label">강의실 &amp; 데스크</span><span class="nav__en">Desk</span></span>
+    </button>
+    <button class="nav__item" role="tab" id="tab-hodu" aria-controls="room-hodu" aria-selected="false" tabindex="-1" data-room="hodu">
+      <span class="nav__num">04</span>
+      <span><span class="nav__label">호두 비서실</span><span class="nav__en">Hodu</span></span>
+    </button>
+    <button class="nav__item" role="tab" id="tab-lounge" aria-controls="room-lounge" aria-selected="false" tabindex="-1" data-room="lounge">
+      <span class="nav__num">05</span>
+      <span><span class="nav__label">제주 라운지</span><span class="nav__en">Lounge</span></span>
+    </button>
+  </nav>
+
+  <div class="rail__foot">
+    <div class="clock">
+      <span class="clock__time" id="clock">--:--:--</span>
+      <span class="clock__zone">KST</span>
+    </div>
+    <div class="rail__meta">
+      JEJU · 33.49°N<br>
+      <b id="railDate">2026.12.01</b>
+    </div>
+    <div class="status"><i aria-hidden="true"></i> Open · 5 rooms</div>
+  </div>
+</aside>
+
+<div class="topbar">
+  <div class="topbar__brand"><span class="topbar__mark" aria-hidden="true">ㅋ</span> 쿨제이 오피스</div>
+  <div class="topbar__time" id="topbarTime">--:--</div>
+</div>
+
+<main>
+
+  <!-- ═════════════ 01 STUDIO ═════════════ -->
+  <section class="room is-active" id="room-studio" role="tabpanel" aria-labelledby="tab-studio" tabindex="0">
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero__time reveal" id="heroTime">
+          <span><b>제주</b> · 노형동</span>
+          <span id="heroClock">--:--</span>
+          <span>제주 AI 강사 쿨제이</span>
+        </div>
+
+        <h1 class="hero__title reveal">
+          <span class="l1">AI로 짓는,</span>
+          <span class="l1"><em>가벼운</em> 하루.</span>
+        </h1>
+
+        <p class="hero__sub reveal">
+          제주에서 생성형 AI와 바이브코딩을 가르칩니다.
+          <b>어려운 도구를 일상의 손에 쥐여주는 일</b> — 강의와 컨설팅, 그리고 매일 밤의 기록.
+        </p>
+
+        <div class="hero__greet reveal">
+          <p id="greeting">좋은 아침입니다, 정혜 님.</p>
+          <small id="greetMeta">2026년 12월 1일 화요일 · 오전 10:46</small>
+        </div>
+      </header>
+
+      <div class="studio-grid">
+        <article class="card focus reveal" aria-labelledby="focusLabel">
+          <div class="card__label" id="focusLabel"><span>Today&rsquo;s Focus</span><b>01</b></div>
+          <h3>오늘의 포커스</h3>
+          <p style="margin-bottom:12px">오늘 꼭 끝낼 한 가지. 적어두면 이 브라우저에 남습니다.</p>
+          <textarea id="focus" aria-label="오늘의 포커스 메모" placeholder="예: 저녁 9시 블로그 초안 확인하고 발행하기"></textarea>
+          <div class="focus__foot">
+            <span class="saved" id="focusSaved">저장 대기</span>
+            <span class="hint">Local storage</span>
+          </div>
+        </article>
+
+        <div class="reveal">
+          <div class="card__label" style="margin-bottom:12px"><span>Contact</span><b>02</b></div>
+          <div class="contacts">
+            <a class="contact" href="tel:+821026544108">
+              <span class="contact__ico" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+              </span>
+              <span><span class="contact__k">전화 · 강의 문의</span><span class="contact__v">010-2654-4108</span></span>
+              <span class="contact__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact" href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">
+              <span class="contact__ico" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4z"/><path d="M8 9v6M8 9l8 6V9"/></svg>
+              </span>
+              <span><span class="contact__k">네이버 블로그</span><span class="contact__v">blog.naver.com/coolfacejh</span></span>
+              <span class="contact__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact" href="mailto:coolfacejh@gmail.com">
+              <span class="contact__ico" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></svg>
+              </span>
+              <span><span class="contact__k">이메일</span><span class="contact__v">coolfacejh@gmail.com</span></span>
+              <span class="contact__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p style="margin-top:14px;font-size:.82rem;color:var(--muted);line-height:1.8">
+            강의 · 컨설팅 · 협업 문의는 전화나 메일로 편하게 주세요.
+          </p>
+        </div>
+      </div>
+
+      <div class="stack reveal" aria-label="하는 일">
+        <span class="tag">생성형 AI 실무</span>
+        <span class="tag">바이브코딩 앱 · 웹</span>
+        <span class="tag">클로드 · 챗GPT</span>
+        <span class="tag">캔바 · 숏폼 자동화</span>
+        <span class="tag">AI 에이전트</span>
+        <span class="tag">제주 · 강의</span>
+      </div>
+
+      <footer class="foot">
+        <span>© 2026 쿨제이 · Jeju</span>
+        <span>Built with <a href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">호두</a></span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ═════════════ 02 LAB ═════════════ -->
+  <section class="room" id="room-lab" role="tabpanel" aria-labelledby="tab-lab" tabindex="0">
+    <div class="wrap">
+      <header class="room-head">
+        <div class="eyebrow reveal"><b>02</b> <span>Vibe Coding Lab</span></div>
+        <h2 class="room-title reveal">바이브코딩 <em>랩</em></h2>
+        <p class="lead reveal">요즘 만지작거린 도구와 글. 매일 밤 9시, 하나씩 쌓입니다.<br><strong>MCP · 스킬 · 에이전트</strong> — 강의에서 가장 먼저 꺼내는 이야기들.</p>
+      </header>
+
+      <div class="sec">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>02.1</b>아카이브</h3>
+          <span class="sec__aside" id="archiveCount">4 posts</span>
+        </div>
+
+        <div class="archive reveal">
+          <article class="entry">
+            <div class="entry__no">01</div>
+            <div class="entry__body">
+              <h3><a href="https://blog.naver.com/coolfacejh/224498954653" target="_blank" rel="noopener">클로드 Skills over MCP — 스킬을 MCP로 옮기다</a></h3>
+              <p>매번 같은 설명을 반복하지 않도록, 자주 쓰는 업무 방식을 스킬로 만들어 붙이는 방법. 실습 화면 캡처를 곁들여 정리했습니다.</p>
+              <div class="entry__meta"><span>AI · 바이브코딩 툴킷</span><span>클로드</span><span>MCP</span></div>
+            </div>
+            <span class="entry__go" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="entry">
+            <div class="entry__no">02</div>
+            <div class="entry__body">
+              <h3><a href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">어도비 로컬 MCP &amp; 크리에이티브 에이전트</a></h3>
+              <p>포토샵·일러스트를 AI 에이전트가 직접 다루는 순간. 로컬에서 돌리는 MCP의 장단점과 실무에 붙이는 순서를 정리했습니다.</p>
+              <div class="entry__meta"><span>AI · 바이브코딩 툴킷</span><span>어도비</span><span>에이전트</span></div>
+            </div>
+            <span class="entry__go" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="entry">
+            <div class="entry__no">03</div>
+            <div class="entry__body">
+              <h3><a href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">캔바 MCP &amp; Magic Layers</a></h3>
+              <p>디자인 도구도 이제 대화로 부린다 — 캔바 MCP 연결부터 Magic Layers로 레이어를 자동 분리하는 흐름까지.</p>
+              <div class="entry__meta"><span>AI · 바이브코딩 툴킷</span><span>캔바</span><span>디자인</span></div>
+            </div>
+            <span class="entry__go" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="entry">
+            <div class="entry__no">04</div>
+            <div class="entry__body">
+              <h3><a href="https://blog.naver.com/coolfacejh/224495246710" target="_blank" rel="noopener">AI가 내 방식대로 일하는 &lsquo;에이전트 스킬&rsquo; 10분 정리</a></h3>
+              <p>에이전트 스킬을 처음 볼 때 확인할 것들. 메타데이터 토큰, 안 쓰는 경우, 남의 스킬은 scripts 폴더부터 — 댓글로 받은 지적까지 반영했습니다.</p>
+              <div class="entry__meta"><span>AI · 바이브코딩 툴킷</span><span>에이전트 스킬</span><span>10분</span></div>
+            </div>
+            <span class="entry__go" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>02.2</b>프롬프트 메모장</h3>
+          <span class="sec__aside">Add · Copy</span>
+        </div>
+
+        <div class="grid grid--2" id="promptList"></div>
+
+        <form class="form reveal" id="promptForm" autocomplete="off">
+          <div class="form__row">
+            <input class="field" id="promptTitle" type="text" placeholder="제목 — 예: 강의 피드백 정리" maxlength="60" required>
+            <input class="field" id="promptText" type="text" placeholder="프롬프트 내용을 붙여넣으세요" maxlength="400" required>
+            <button class="btn" type="submit">추가</button>
+          </div>
+        </form>
+      </div>
+
+      <footer class="foot">
+        <span>© 2026 쿨제이 · Jeju</span>
+        <span>Archive · <a href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">AI · 바이브코딩 툴킷</a></span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ═════════════ 03 DESK ═════════════ -->
+  <section class="room" id="room-desk" role="tabpanel" aria-labelledby="tab-desk" tabindex="0">
+    <div class="wrap">
+      <header class="room-head">
+        <div class="eyebrow reveal"><b>03</b> <span>Lecture Desk</span></div>
+        <h2 class="room-title reveal">강의실 <em>&amp;</em> 데스크</h2>
+        <p class="lead reveal">가르치는 일과 굴러가는 일. <strong>오늘의 할 일</strong>은 여기서 정리합니다.</p>
+      </header>
+
+      <div class="sec" style="margin-top:0">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>03.1</b>커리큘럼</h3>
+          <span class="sec__aside">3 Programs</span>
+        </div>
+        <div class="grid grid--3">
+          <article class="card course reveal">
+            <span class="course__no">PROGRAM 01</span>
+            <h3>생성형 AI 실무</h3>
+            <p>챗GPT · 클로드로 문서, 이미지, 자료를 하루 만에 뽑아내는 실습형 강의.</p>
+            <ul>
+              <li>프롬프트 설계 3단계</li>
+              <li>보고서 · 기획안 · 카드뉴스</li>
+              <li>실습 위주 3시간</li>
+            </ul>
+          </article>
+          <article class="card course reveal">
+            <span class="course__no">PROGRAM 02</span>
+            <h3>바이브코딩 앱 · 웹 제작</h3>
+            <p>코드를 몰라도 앱과 웹을 완성하는 과정. 기획서를 화면으로 바꾸는 연습.</p>
+            <ul>
+              <li>화면 설계와 배포</li>
+              <li>AI에게 일 시키는 법</li>
+              <li>4주 · 주 1회</li>
+            </ul>
+          </article>
+          <article class="card course reveal">
+            <span class="course__no">PROGRAM 03</span>
+            <h3>캔바 · 숏폼 자동화</h3>
+            <p>카드뉴스, 릴스, 숏폼을 손과 AI로 반씩 나눠 만드는 콘텐츠 워크숍.</p>
+            <ul>
+              <li>템플릿 · 브랜드 키트</li>
+              <li>대본 → 숏폼 편집</li>
+              <li>반나절 워크숍</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>03.2</b>할 일 보드</h3>
+          <span class="sec__aside" id="todoAside">0 open</span>
+        </div>
+
+        <div class="reveal">
+          <form class="todo-input" id="todoForm" autocomplete="off">
+            <input class="field" id="todoInput" type="text" placeholder="할 일을 적고 Enter — 예: 목요일 특강 자료 마무리" maxlength="120" aria-label="새 할 일">
+            <button class="btn" type="submit">추가</button>
+          </form>
+
+          <ul class="todos" id="todoList" aria-live="polite"></ul>
+
+          <div class="progress">
+            <div class="progress__bar"><div class="progress__fill" id="progressFill"></div></div>
+            <span class="progress__txt" id="progressTxt">0 / 0 완료</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <span>© 2026 쿨제이 · Jeju</span>
+        <span>Desk · Local only</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ═════════════ 04 HODU ═════════════ -->
+  <section class="room" id="room-hodu" role="tabpanel" aria-labelledby="tab-hodu" tabindex="0">
+    <div class="wrap">
+      <header class="room-head">
+        <div class="eyebrow reveal"><b>04</b> <span>Hodu&rsquo;s Room</span></div>
+        <h2 class="room-title reveal">호두 <em>비서실</em></h2>
+        <p class="lead reveal">말로만 시켜두면 알아서 굴러갑니다. <strong>아침과 밤의 루틴</strong>, 그리고 급한 메모.</p>
+      </header>
+
+      <div class="hodu">
+        <article class="hodu__card reveal">
+          <div>
+            <div class="hodu__mono" aria-hidden="true">ㅎ</div>
+            <div class="hodu__name">호두 <span style="font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--faint);font-weight:400">HODU</span></div>
+            <div class="hodu__role">AI 비서 · 상시 대기</div>
+            <p class="hodu__quote">&ldquo;아침엔 전화로 깨우고, 밤엔 글을 써놓습니다.<br>정혜 님은 확인만 하세요.&rdquo;</p>
+          </div>
+          <div class="stack" style="margin-top:0">
+            <span class="tag">모닝콜</span>
+            <span class="tag">일정 브리핑</span>
+            <span class="tag">블로그 초안</span>
+            <span class="tag">맛집 · 서류</span>
+          </div>
+        </article>
+
+        <div class="hodu__list reveal">
+          <div class="routine">
+            <div class="routine__time">06:35</div>
+            <div>
+              <div class="routine__k">모닝콜 &amp; 아침 브리핑</div>
+              <div class="routine__d">평일 · 월–금</div>
+            </div>
+            <div class="routine__next" data-next="morning"><b>계산 중</b><span>다음 실행</span></div>
+          </div>
+          <div class="routine">
+            <div class="routine__time">21:00</div>
+            <div>
+              <div class="routine__k">바이브코딩 블로그 초안</div>
+              <div class="routine__d">매일 · 주제 5개 컨펌</div>
+            </div>
+            <div class="routine__next" data-next="blog"><b>계산 중</b><span>다음 실행</span></div>
+          </div>
+          <div class="routine">
+            <div class="routine__time">IDLE</div>
+            <div>
+              <div class="routine__k">요청 시 처리</div>
+              <div class="routine__d">맛집 · 서류 · 일정</div>
+            </div>
+            <div class="routine__next"><b>상시</b><span>대기 중</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>04.1</b>호두에게 맡길 일</h3>
+          <span class="sec__aside">Quick memo</span>
+        </div>
+        <article class="card reveal">
+          <p style="margin-bottom:12px">떠오를 때 적어두세요. 다음에 앱에서 그대로 이어갑니다.</p>
+          <textarea class="field" id="hoduMemo" style="min-height:120px" aria-label="호두에게 맡길 일 메모" placeholder="예: 다음 주 목요일 특강 장소·주차 안내 다시 확인해줘"></textarea>
+          <div class="focus__foot">
+            <span class="saved" id="hoduSaved">저장 대기</span>
+            <span class="hint">Local storage</span>
+          </div>
+        </article>
+      </div>
+
+      <footer class="foot">
+        <span>© 2026 쿨제이 · Jeju</span>
+        <span>Hodu · Always on</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ═════════════ 05 LOUNGE ═════════════ -->
+  <section class="room" id="room-lounge" role="tabpanel" aria-labelledby="tab-lounge" tabindex="0">
+    <div class="wrap">
+      <header class="room-head">
+        <div class="eyebrow reveal"><b>05</b> <span>Jeju Lounge</span></div>
+        <h2 class="room-title reveal">제주 <em>라운지</em></h2>
+        <p class="lead reveal">노형동과 서귀포를 오가는 사이, 마음에 남은 곳들. <strong>손님 모실 때</strong> 가장 먼저 떠오르는 순서로.</p>
+      </header>
+
+      <div class="sec" style="margin-top:0">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>05.1</b>단골 스팟</h3>
+          <span class="sec__aside">Curated</span>
+        </div>
+        <div class="grid grid--auto">
+          <article class="card place reveal">
+            <span class="place__kicker">서귀포 · 사계</span>
+            <h3>사계 해변 · 용머리해안</h3>
+            <p>현무암 절벽과 산방산이 한 프레임에 들어오는 곳. 해 질 무렵이 가장 좋습니다.</p>
+            <span class="place__glyph" aria-hidden="true">海</span>
+          </article>
+          <article class="card place reveal">
+            <span class="place__kicker">서귀포 · 산방산</span>
+            <h3>산방산</h3>
+            <p>산 아래로 펼쳐진 들과 바다. 드라이브 코스로 묶기 좋은 동선입니다.</p>
+            <span class="place__glyph" aria-hidden="true">山</span>
+          </article>
+          <article class="card place reveal">
+            <span class="place__kicker">서광 · 오설록</span>
+            <h3>오설록 티 뮤지엄</h3>
+            <p>초록 다원과 차 한 잔. 손님 모실 때 가장 실패가 적은 선택.</p>
+            <span class="place__glyph" aria-hidden="true">茶</span>
+          </article>
+          <article class="card place reveal">
+            <span class="place__kicker">안덕 · 카멜리아힐</span>
+            <h3>카멜리아힐</h3>
+            <p>겨울에도 꽃이 있는 몇 안 되는 정원. 사진 남기기 좋은 곳.</p>
+            <span class="place__glyph" aria-hidden="true">花</span>
+          </article>
+          <article class="card place reveal">
+            <span class="place__kicker">제주시 · 저녁</span>
+            <h3>초밥 포장 &amp; 심야 식당</h3>
+            <p>포장해서 집에서, 늦은 시간에도 열려 있는 곳 위주로. 공항 근처 심야 맛집도 함께 기억해 둡니다.</p>
+            <span class="place__glyph" aria-hidden="true">食</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec__head reveal">
+          <h3 class="sec__title"><b>05.2</b>나만의 플레이스</h3>
+          <span class="sec__aside" id="placeAside">0 added</span>
+        </div>
+
+        <div class="grid grid--auto" id="placeList"></div>
+
+        <form class="form reveal" id="placeForm" autocomplete="off">
+          <div class="form__row">
+            <input class="field" id="placeName" type="text" placeholder="장소 이름 — 예: 협재 금능해변" maxlength="50" required>
+            <input class="field" id="placeNote" type="text" placeholder="한 줄 메모 — 예: 손님 오면 꼭 데려갈 곳" maxlength="140" required>
+            <button class="btn" type="submit">추가</button>
+          </div>
+        </form>
+      </div>
+
+      <footer class="foot">
+        <span>© 2026 쿨제이 · Jeju</span>
+        <span>Lounge · <a href="https://blog.naver.com/coolfacejh" target="_blank" rel="noopener">제주 일상 · 산책</a></span>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* ---------- storage ---------- */
+  var store = {
+    get: function (key, fallback) {
+      try {
+        var raw = window.localStorage.getItem('coolj.' + key);
+        if (raw === null) return fallback;
+        return JSON.parse(raw);
+      } catch (e) { return fallback; }
+    },
+    set: function (key, value) {
+      try { window.localStorage.setItem('coolj.' + key, JSON.stringify(value)); return true; }
+      catch (e) { return false; }
+    }
+  };
+
+  var id = function () { return 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
+
+  /* ---------- toast ---------- */
+  var toastEl = $('#toast');
+  var toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-on'); }, 2200);
+  }
+
+  /* ---------- clock & greeting ---------- */
+  var clockEl = $('#clock');
+  var topbarTime = $('#topbarTime');
+  var heroClock = $('#heroClock');
+  var railDate = $('#railDate');
+  var greetingEl = $('#greeting');
+  var greetMeta = $('#greetMeta');
+
+  var WEEK = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function greetingFor(h) {
+    if (h < 5) return '늦은 밤이네요, 정혜 님.';
+    if (h < 9) return '좋은 아침입니다, 정혜 님.';
+    if (h < 12) return '좋은 오전입니다, 정혜 님.';
+    if (h < 14) return '점심시간이네요, 정혜 님.';
+    if (h < 18) return '좋은 오후입니다, 정혜 님.';
+    if (h < 22) return '좋은 저녁입니다, 정혜 님.';
+    return '늦은 밤에도 반갑습니다, 정혜 님.';
+  }
+
+  function tick() {
+    var d = new Date();
+    var hh = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds());
+    if (clockEl) clockEl.textContent = hh;
+    if (topbarTime) topbarTime.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    if (heroClock) heroClock.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ' KST';
+    if (railDate) railDate.textContent = d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate());
+    if (greetingEl) greetingEl.textContent = greetingFor(d.getHours());
+
+    if (greetMeta) {
+      var h12 = d.getHours() % 12; if (h12 === 0) h12 = 12;
+      var ampm = d.getHours() < 12 ? '오전' : '오후';
+      greetMeta.textContent = d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' +
+        WEEK[d.getDay()] + ' · ' + ampm + ' ' + h12 + '시 ' + d.getMinutes() + '분';
+    }
+    paintRoutines();
+  }
+
+  /* ---------- room routing ---------- */
+  var rooms = ['studio', 'lab', 'desk', 'hodu', 'lounge'];
+  var TITLES = {
+    studio: '쿨제이 오피스 — 제주 AI 강사 김정혜 | 생성형 AI · 바이브코딩',
+    lab: '바이브코딩 랩 — 쿨제이 오피스',
+    desk: '강의실 & 데스크 — 쿨제이 오피스',
+    hodu: '호두 비서실 — 쿨제이 오피스',
+    lounge: '제주 라운지 — 쿨제이 오피스'
+  };
+  var tabs = $$('.nav__item');
+
+  function activate(name, updateHash) {
+    if (rooms.indexOf(name) === -1) name = 'studio';
+    rooms.forEach(function (r) {
+      var section = document.getElementById('room-' + r);
+      if (section) section.classList.toggle('is-active', r === name);
+    });
+    tabs.forEach(function (btn) {
+      var on = btn.getAttribute('data-room') === name;
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      btn.tabIndex = on ? 0 : -1;
+    });
+    document.body.setAttribute('data-room', name);
+    document.title = TITLES[name] || TITLES.studio;
+
+    var active = document.getElementById('room-' + name);
+    if (active) {
+      $$('.reveal', active).forEach(function (el, i) {
+        el.style.animation = 'none';
+        void el.offsetWidth;
+        el.style.animation = '';
+        el.style.animationDelay = Math.min(i * 55, 420) + 'ms';
+      });
+    }
+    if (updateHash) {
+      if (history.replaceState) history.replaceState(null, '', '#' + name);
+      else window.location.hash = name;
+    }
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  tabs.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { activate(btn.getAttribute('data-room'), true); });
+    btn.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = tabs.length - 1;
+      if (next !== null) {
+        e.preventDefault();
+        tabs[next].focus();
+        activate(tabs[next].getAttribute('data-room'), true);
+      }
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (/^[1-5]$/.test(e.key)) activate(rooms[parseInt(e.key, 10) - 1], true);
+  });
+
+  function fromHash() {
+    var h = (window.location.hash || '').replace('#', '');
+    activate(rooms.indexOf(h) !== -1 ? h : 'studio', false);
+  }
+  window.addEventListener('hashchange', fromHash);
+
+  /* ---------- studio focus ---------- */
+  var focusEl = $('#focus');
+  var focusSaved = $('#focusSaved');
+  if (focusEl) {
+    var savedFocus = store.get('focus', '');
+    if (savedFocus) focusEl.value = savedFocus;
+    var focusTimer = null;
+    focusEl.addEventListener('input', function () {
+      focusSaved.textContent = '저장 중…';
+      focusSaved.classList.add('is-live');
+      clearTimeout(focusTimer);
+      focusTimer = setTimeout(function () {
+        var ok = store.set('focus', focusEl.value);
+        var t = new Date();
+        focusSaved.textContent = ok ? '저장됨 · ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) : '저장할 수 없어요';
+        setTimeout(function () { focusSaved.classList.remove('is-live'); }, 1600);
+      }, 420);
+    });
+  }
+
+  /* ---------- clipboard ---------- */
+  function copyText(text) {
+    return new Promise(function (resolve) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { resolve(true); }, function () { resolve(legacyCopy(text)); });
+      } else {
+        resolve(legacyCopy(text));
+      }
+    });
+  }
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  /* ---------- prompts ---------- */
+  var promptList = $('#promptList');
+  var promptForm = $('#promptForm');
+  var DEFAULT_PROMPTS = [
+    {
+      id: 'p1',
+      title: '강의안 뼈대 잡기',
+      text: '다음 주제로 90분 강의안을 만들어줘. 대상은 [수강생], 목표는 [배움]. 도입-실습-정리 3단 구성으로, 15분 단위 타임라인과 슬라이드 제목까지 뽑아줘.'
+    },
+    {
+      id: 'p2',
+      title: '블로그 글 다듬기',
+      text: '아래 글을 제주 AI 강사 쿨제이 말투로 다듬어줘. 문단은 짧게, 존댓말로, 이미지가 들어갈 자리는 [이미지]로 표시하고 마지막에 요약 3줄을 붙여줘.'
+    },
+    {
+      id: 'p3',
+      title: '바이브코딩 디버깅',
+      text: '아래 코드가 안 되는 이유를 먼저 설명하고, 최소 수정으로 고친 전체 코드를 줘. 콘솔 에러는 [에러], 기대 동작은 [동작]이야.'
+    }
+  ];
+
+  var prompts = store.get('prompts', null);
+  if (!prompts) { prompts = DEFAULT_PROMPTS.slice(); store.set('prompts', prompts); }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function renderPrompts() {
+    if (!promptList) return;
+    promptList.innerHTML = '';
+    if (!prompts.length) {
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '아직 저장된 프롬프트가 없습니다. 자주 쓰는 문장을 하나 넣어두세요.';
+      promptList.appendChild(empty);
+      return;
+    }
+    prompts.forEach(function (p) {
+      var card = document.createElement('article');
+      card.className = 'card prompt';
+      card.innerHTML =
+        '<div class="prompt__top"><h3 class="prompt__title"></h3></div>' +
+        '<p class="prompt__text"></p>' +
+        '<div class="prompt__act">' +
+        '<button class="mini" type="button" data-copy>복사</button>' +
+        '<button class="mini mini--del" type="button" data-del aria-label="삭제">✕</button>' +
+        '</div>';
+      $('.prompt__title', card).textContent = p.title;
+      $('.prompt__text', card).textContent = p.text;
+
+      $('[data-copy]', card).addEventListener('click', function (ev) {
+        var btn = ev.currentTarget;
+        copyText(p.text).then(function (ok) {
+          if (ok) {
+            btn.textContent = '복사됨';
+            btn.classList.add('is-done');
+            setTimeout(function () { btn.textContent = '복사'; btn.classList.remove('is-done'); }, 1600);
+            toast('프롬프트를 복사했어요');
+          } else {
+            toast('복사가 막혔어요 — 문장을 길게 눌러 선택해 주세요');
+          }
+        });
+      });
+
+      $('[data-del]', card).addEventListener('click', function () {
+        prompts = prompts.filter(function (x) { return x.id !== p.id; });
+        store.set('prompts', prompts);
+        renderPrompts();
+        toast('프롬프트를 지웠어요');
+      });
+
+      promptList.appendChild(card);
+    });
+  }
+
+  if (promptForm) {
+    promptForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var t = $('#promptTitle').value.trim();
+      var x = $('#promptText').value.trim();
+      if (!t || !x) return;
+      prompts.unshift({ id: id(), title: t, text: x });
+      store.set('prompts', prompts);
+      $('#promptTitle').value = '';
+      $('#promptText').value = '';
+      renderPrompts();
+      toast('프롬프트를 저장했어요');
+      $('#promptTitle').focus();
+    });
+  }
+  renderPrompts();
+
+  /* ---------- todos ---------- */
+  var todoForm = $('#todoForm');
+  var todoInput = $('#todoInput');
+  var todoList = $('#todoList');
+  var progressFill = $('#progressFill');
+  var progressTxt = $('#progressTxt');
+  var todoAside = $('#todoAside');
+  var todos = store.get('todos', []);
+  if (!Array.isArray(todos)) todos = [];
+
+  function renderTodos() {
+    if (!todoList) return;
+    todoList.innerHTML = '';
+    if (!todos.length) {
+      var li = document.createElement('li');
+      li.className = 'empty';
+      li.textContent = '아직 비어 있어요. 오늘의 첫 할 일을 적어보세요.';
+      todoList.appendChild(li);
+    }
+    todos.forEach(function (t) {
+      var li = document.createElement('li');
+      li.className = 'todo' + (t.done ? ' is-done' : '');
+      li.innerHTML =
+        '<button class="todo__check" type="button" role="checkbox" aria-checked="' + (t.done ? 'true' : 'false') + '" aria-label="완료 표시"></button>' +
+        '<span class="todo__text"></span>' +
+        '<button class="todo__del" type="button" aria-label="삭제">✕</button>';
+      $('.todo__text', li).textContent = t.text;
+
+      $('.todo__check', li).addEventListener('click', function () {
+        t.done = !t.done;
+        store.set('todos', todos);
+        renderTodos();
+      });
+      $('.todo__del', li).addEventListener('click', function () {
+        todos = todos.filter(function (x) { return x.id !== t.id; });
+        store.set('todos', todos);
+        renderTodos();
+      });
+      todoList.appendChild(li);
+    });
+
+    var done = todos.filter(function (t) { return t.done; }).length;
+    var pct = todos.length ? Math.round((done / todos.length) * 100) : 0;
+    if (progressFill) progressFill.style.width = pct + '%';
+    if (progressTxt) progressTxt.textContent = done + ' / ' + todos.length + ' 완료' + (todos.length ? ' · ' + pct + '%' : '');
+    if (todoAside) todoAside.textContent = (todos.length - done) + ' open';
+  }
+
+  if (todoForm) {
+    todoForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = todoInput.value.trim();
+      if (!text) return;
+      todos.unshift({ id: id(), text: text, done: false });
+      store.set('todos', todos);
+      todoInput.value = '';
+      renderTodos();
+    });
+  }
+  renderTodos();
+
+  /* ---------- hodu memo ---------- */
+  var hoduMemo = $('#hoduMemo');
+  var hoduSaved = $('#hoduSaved');
+  if (hoduMemo) {
+    var m = store.get('hoduMemo', '');
+    if (m) hoduMemo.value = m;
+    var hTimer = null;
+    hoduMemo.addEventListener('input', function () {
+      hoduSaved.textContent = '저장 중…';
+      hoduSaved.classList.add('is-live');
+      clearTimeout(hTimer);
+      hTimer = setTimeout(function () {
+        var ok = store.set('hoduMemo', hoduMemo.value);
+        var d = new Date();
+        hoduSaved.textContent = ok ? '저장됨 · ' + pad(d.getHours()) + ':' + pad(d.getMinutes()) : '저장할 수 없어요';
+        setTimeout(function () { hoduSaved.classList.remove('is-live'); }, 1600);
+      }, 420);
+    });
+  }
+
+  /* ---------- routines ---------- */
+  function nextRun(hour, minute, weekdaysOnly) {
+    var now = new Date();
+    for (var d = 0; d < 10; d++) {
+      var t = new Date(now.getFullYear(), now.getMonth(), now.getDate() + d, hour, minute, 0, 0);
+      if (t.getTime() <= now.getTime()) continue;
+      if (weekdaysOnly) {
+        var wd = t.getDay();
+        if (wd === 0 || wd === 6) continue;
+      }
+      return t;
+    }
+    return null;
+  }
+
+  function diffText(ms) {
+    var mins = Math.round(ms / 60000);
+    var h = Math.floor(mins / 60), mm = mins % 60;
+    if (h >= 24) { var dd = Math.floor(h / 24); return dd + '일 ' + (h % 24) + '시간 후'; }
+    if (h > 0) return h + '시간 ' + (mm > 0 ? mm + '분 ' : '') + '후';
+    return Math.max(1, mm) + '분 후';
+  }
+
+  function dayLabel(target) {
+    var now = new Date();
+    var a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var b = new Date(target.getFullYear(), target.getMonth(), target.getDate());
+    var diff = Math.round((b - a) / 86400000);
+    if (diff === 0) return '오늘';
+    if (diff === 1) return '내일';
+    return WEEK[target.getDay()];
+  }
+
+  function paintRoutines() {
+    var jobs = [
+      { key: 'morning', h: 6, m: 35, weekdays: true },
+      { key: 'blog', h: 21, m: 0, weekdays: false }
+    ];
+    jobs.forEach(function (job) {
+      var el = document.querySelector('[data-next="' + job.key + '"]');
+      if (!el) return;
+      var t = nextRun(job.h, job.m, job.weekdays);
+      if (!t) return;
+      var b = el.querySelector('b');
+      var s = el.querySelector('span');
+      if (b) b.textContent = dayLabel(t) + ' ' + pad(t.getHours()) + ':' + pad(t.getMinutes());
+      if (s) s.textContent = diffText(t.getTime() - Date.now());
+    });
+  }
+
+  /* ---------- places ---------- */
+  var placeList = $('#placeList');
+  var placeForm = $('#placeForm');
+  var placeAside = $('#placeAside');
+  var places = store.get('places', []);
+  if (!Array.isArray(places)) places = [];
+
+  function renderPlaces() {
+    if (!placeList) return;
+    placeList.innerHTML = '';
+    places.forEach(function (p) {
+      var card = document.createElement('article');
+      card.className = 'card place place--mine';
+      card.innerHTML =
+        '<span class="place__kicker">나의 기록</span>' +
+        '<h3></h3>' +
+        '<p></p>' +
+        '<div class="prompt__act"><button class="mini mini--del" type="button" aria-label="삭제">✕</button></div>';
+      $('h3', card).textContent = p.name;
+      $('p', card).textContent = p.note;
+      $('button', card).addEventListener('click', function () {
+        places = places.filter(function (x) { return x.id !== p.id; });
+        store.set('places', places);
+        renderPlaces();
+        toast('플레이스를 지웠어요');
+      });
+      placeList.appendChild(card);
+    });
+    if (placeAside) placeAside.textContent = places.length + ' added';
+  }
+
+  if (placeForm) {
+    placeForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = $('#placeName').value.trim();
+      var note = $('#placeNote').value.trim();
+      if (!name || !note) return;
+      places.unshift({ id: id(), name: name, note: note });
+      store.set('places', places);
+      $('#placeName').value = '';
+      $('#placeNote').value = '';
+      renderPlaces();
+      toast('플레이스를 추가했어요');
+    });
+  }
+  renderPlaces();
+
+  /* ---------- boot ---------- */
+  fromHash();
+  tick();
+  setInterval(tick, 1000);
+  setInterval(paintRoutines, 60000);
+})();
+</script>
+</body>
+</html>
