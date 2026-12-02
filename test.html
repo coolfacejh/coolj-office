@@ -31,7 +31,7 @@
     ]));
     localStorage.setItem('coolj.hodu', '목요일 오후는 비워두기');
   } catch(e){}
-  document.getElementById('f').src = 'index.html' + (room ? '#room-' + room : '');
+  document.getElementById('f').src = 'index.html?v=' + Date.now() + (room ? '#room-' + room : '');
 })();
 </script>
 </body>
