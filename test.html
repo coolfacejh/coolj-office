@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>mobile test harness</title>
+<style>
+  body{margin:0;background:#888;font-family:sans-serif}
+  #wrap{width:390px;margin:0;background:#fff}
+  iframe{width:390px;height:844px;border:0;display:block}
+</style>
+</head>
+<body>
+<div id="wrap"><iframe id="f" src="about:blank"></iframe></div>
+<script>
+(function(){
+  var room = new URLSearchParams(location.search).get('room') || '';
+  var today = new Date();
+  var d2 = new Date(today.getTime() + 2*86400000);
+  var iso = d2.getFullYear() + '-' + String(d2.getMonth()+1).padStart(2,'0') + '-' + String(d2.getDate()).padStart(2,'0');
+  try {
+    localStorage.setItem('coolj.class', JSON.stringify([
+      {id:'t1', text:'목요일 강의 교안 마무리', date:iso, done:false, at:Date.now()-3},
+      {id:'t2', text:'강의실 빔프로젝터 확인', date:'', done:false, at:Date.now()-2},
+      {id:'t3', text:'수강생 명단 정리', date:'', done:true, at:Date.now()-1}
+    ]));
+    localStorage.setItem('coolj.lab', JSON.stringify([
+      {id:'p1', title:'강의 오프닝 프롬프트', body:'제주 사례를 넣고, 3단계로 나눠서 설명해줘.', at:Date.now()}
+    ]));
+    localStorage.setItem('coolj.lounge', JSON.stringify([
+      {id:'j1', name:'애월 작은 카페', note:'바다 보이는 창가 자리. 손님 모시기 좋음.', at:Date.now()}
+    ]));
+    localStorage.setItem('coolj.hodu', '목요일 오후는 비워두기');
+  } catch(e){}
+  document.getElementById('f').src = 'index.html' + (room ? '#room-' + room : '');
+})();
+</script>
+</body>
+</html>
