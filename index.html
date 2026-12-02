@@ -1040,6 +1040,35 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
   function uid() {
     return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   }
+
+  /* 이전 버전(coolj.prompts/todos/places)에 남아 있는 메모를 새 방으로 옮긴다 */
+  (function migrateOld() {
+    try {
+      if (read('migrated', false)) return;
+      var p = read('prompts', null);
+      if (!localStorage.getItem('coolj.lab') && Array.isArray(p)) {
+        var lab = p.filter(function (o) { return o && o.title; }).map(function (o, i) {
+          return { id: o.id || uid(), title: String(o.title), body: String(o.text || ''), at: Date.now() - i };
+        });
+        if (lab.length) write('lab', lab);
+      }
+      var t = read('todos', null);
+      if (!localStorage.getItem('coolj.class') && Array.isArray(t)) {
+        var cls = t.filter(function (o) { return o && o.text; }).map(function (o, i) {
+          return { id: o.id || uid(), text: String(o.text), date: '', done: !!o.done, at: Date.now() - i };
+        });
+        if (cls.length) write('class', cls);
+      }
+      var pl = read('places', null);
+      if (!localStorage.getItem('coolj.lounge') && Array.isArray(pl)) {
+        var lng = pl.filter(function (o) { return o && o.name; }).map(function (o, i) {
+          return { id: o.id || uid(), name: String(o.name), note: String(o.note || ''), at: Date.now() - i };
+        });
+        if (lng.length) write('lounge', lng);
+      }
+      write('migrated', true);
+    } catch (e) {}
+  })();
   function esc(str) {
     return String(str).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
