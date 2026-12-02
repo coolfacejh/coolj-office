@@ -498,10 +498,10 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
   .pin::before{width:4px;height:4px}
   /* 좁은 화면에서 이름표가 가장자리에 붙지 않도록 위치를 살짝 안쪽으로 */
   .pin[data-room="studio"]{--x:20% !important;--y:24% !important}
-  .pin[data-room="lab"]{--x:34% !important;--y:60% !important}
+  .pin[data-room="lab"]{--x:29% !important;--y:58% !important}
   .pin[data-room="class"]{--x:66% !important;--y:31% !important}
-  .pin[data-room="hodu"]{--x:30% !important;--y:83% !important}
-  .pin[data-room="lounge"]{--x:72% !important;--y:66% !important}
+  .pin[data-room="hodu"]{--x:29% !important;--y:78% !important}
+  .pin[data-room="lounge"]{--x:70% !important;--y:63% !important}
   .modal{padding:10px}
   .modal-panel{max-height:92vh;border-radius:22px}
   .modal-head{padding:16px 16px 14px;gap:11px}
@@ -564,10 +564,10 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
       <img src="./office-map.png" width="1100" height="1100" alt="제주 바다가 창밖으로 보이는 밝은 3D 미니어처 오피스. 책상에서 노트북으로 일하는 여성 AI 강사, 링라이트, 책장과 화분, 안락의자와 스탠드, 파란 마스코트 인형이 있고 다섯 개의 방 이름표가 있습니다.">
 
       <button class="pin" data-room="studio" style="--x:16%;--y:26%;--pin:#94AA8C" aria-label="쿨제이 스튜디오 열기">스튜디오</button>
-      <button class="pin" data-room="lab" style="--x:29%;--y:62%;--pin:#4E8C9E" aria-label="바이브코딩 랩 열기">바이브코딩 랩</button>
-      <button class="pin" data-room="class" style="--x:66%;--y:30%;--pin:#E0917A" aria-label="강의실 열기">강의실</button>
-      <button class="pin" data-room="hodu" style="--x:27%;--y:86%;--pin:#C3A374" aria-label="호두 비서실 열기">호두 비서실</button>
-      <button class="pin" data-room="lounge" style="--x:77%;--y:69%;--pin:#316C7B" aria-label="제주 라운지 열기">제주 라운지</button>
+      <button class="pin" data-room="lab" style="--x:25%;--y:58%;--pin:#4E8C9E" aria-label="바이브코딩 랩 열기">바이브코딩 랩</button>
+      <button class="pin" data-room="class" style="--x:66%;--y:28%;--pin:#E0917A" aria-label="강의실 열기">강의실</button>
+      <button class="pin" data-room="hodu" style="--x:26%;--y:80%;--pin:#C3A374" aria-label="호두 비서실 열기">호두 비서실</button>
+      <button class="pin" data-room="lounge" style="--x:72%;--y:64%;--pin:#316C7B" aria-label="제주 라운지 열기">제주 라운지</button>
     </div>
 
     <nav class="map-nav" aria-label="메뉴 바로가기">
@@ -759,7 +759,7 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
           <h3 class="sec-title">프롬프트 · 아이디어 메모</h3>
           <span class="saved idle" id="labStatus">이 브라우저에만 저장됩니다</span>
         </div>
-        <form class="idea-form" id="labForm" style="margin-top:12px" autocomplete="off">
+        <form class="idea-form" id="labForm" style="margin-top:12px" autocomplete="off" novalidate>
           <input type="text" id="labTitle" class="idea-title" maxlength="80" placeholder="제목 — 예: 강의 오프닝에 쓸 프롬프트" aria-label="메모 제목" required>
           <textarea id="labBody" rows="3" maxlength="1200" placeholder="프롬프트나 아이디어를 적어 두세요. 적는 대로 이 브라우저에 저장됩니다." aria-label="메모 내용"></textarea>
           <div style="display:flex;justify-content:flex-end"><button class="btn btn-primary" type="submit">메모 남기기</button></div>
@@ -818,7 +818,7 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
           <h3 class="sec-title">강의 할 일 보드</h3>
           <span class="saved idle" id="classStatus">이 브라우저에만 저장됩니다</span>
         </div>
-        <form class="todo-form" id="classForm" style="margin-top:12px" autocomplete="off">
+        <form class="todo-form" id="classForm" style="margin-top:12px" autocomplete="off" novalidate>
           <input type="text" id="classText" maxlength="120" placeholder="할 일 — 예: 목요일 강의 교안 마무리" aria-label="할 일" required>
           <input type="date" id="classDate" aria-label="마감일">
           <button class="btn btn-primary" type="submit">추가</button>
@@ -961,7 +961,7 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
           <h3 class="sec-title">나만의 제주 플레이스</h3>
           <span class="saved idle" id="jejuStatus">이 브라우저에만 저장됩니다</span>
         </div>
-        <form class="idea-form" id="jejuForm" style="margin-top:12px" autocomplete="off">
+        <form class="idea-form" id="jejuForm" style="margin-top:12px" autocomplete="off" novalidate>
           <input type="text" id="jejuName" class="idea-title" maxlength="60" placeholder="장소 이름 — 예: 애월 작은 카페" aria-label="장소 이름" required>
           <textarea id="jejuNote" rows="2" maxlength="600" placeholder="왜 좋았는지, 무엇을 먹었는지, 누구에게 보여주고 싶은지" aria-label="장소 메모"></textarea>
           <div style="display:flex;justify-content:flex-end"><button class="btn btn-primary" type="submit">플레이스 담기</button></div>
@@ -1201,7 +1201,8 @@ input[type="date"]::-webkit-calendar-picker-indicator{opacity:.45}
     e.preventDefault();
     var text = classText.value.trim();
     if (!text) { classText.focus(); return; }
-    classItems.push({ id: uid(), text: text, date: classDate.value || '', done: false, at: Date.now() });
+    var dateVal = /^\d{4}-\d{2}-\d{2}$/.test(classDate.value) ? classDate.value : '';
+    classItems.push({ id: uid(), text: text, date: dateVal, done: false, at: Date.now() });
     var ok = write('class', classItems);
     renderClass();
     classForm.reset();
