@@ -20,6 +20,7 @@
   var d2 = new Date(today.getTime() + 2*86400000);
   var iso = d2.getFullYear() + '-' + String(d2.getMonth()+1).padStart(2,'0') + '-' + String(d2.getDate()).padStart(2,'0');
   try {
+    if (qs.get('clear')) throw 'skip';
     localStorage.setItem('coolj.class', JSON.stringify([
       {id:'t1', text:'목요일 강의 교안 마무리', date:iso, done:false, at:Date.now()-3},
       {id:'t2', text:'강의실 빔프로젝터 확인', date:'', done:false, at:Date.now()-2},
