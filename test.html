@@ -13,7 +13,9 @@
 <div id="wrap"><iframe id="f" src="about:blank"></iframe></div>
 <script>
 (function(){
-  var room = new URLSearchParams(location.search).get('room') || '';
+  var qs = new URLSearchParams(location.search);
+  var room = qs.get('room') || '';
+  if (qs.get('clear')) { try { ['coolj.class','coolj.lab','coolj.lounge','coolj.hodu'].forEach(function(k){ localStorage.removeItem(k); }); } catch(e){} }
   var today = new Date();
   var d2 = new Date(today.getTime() + 2*86400000);
   var iso = d2.getFullYear() + '-' + String(d2.getMonth()+1).padStart(2,'0') + '-' + String(d2.getDate()).padStart(2,'0');
